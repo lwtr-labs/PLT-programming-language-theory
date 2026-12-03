@@ -4,7 +4,7 @@
 void print_binary(int x);
 
 int main(void) {
-    print_binary(9);
+    print_binary(10);
     printf("\n");
 
     return 0;

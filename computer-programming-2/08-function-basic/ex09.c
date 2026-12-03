@@ -16,8 +16,10 @@ void sub(void) {
 }
 
 int main(void) {
-    for (x = 0; x < 10; x++)
+    for (x = 0; x < 10; x++, printf("inc: %d", x)) {
         sub();
+        printf("under sub: %d", x);
+    }
 
     return 0;
 }
