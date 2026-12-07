@@ -6,11 +6,12 @@ int main(void) {
     char data[] = "0001,apple,1200,3";
     char *num, *name, *price, *count;
 
-    num = strtok(data, ",");
+    
     // name = strtok(data, ",");
     // price = strtok(data, ",");
     // count = strtok(data, ",");
-
+    
+    num = strtok(data, ",");
     name = strtok(NULL, ",");
     price = strtok(NULL, ",");
     count = strtok(NULL, ",");
