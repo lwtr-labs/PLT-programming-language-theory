@@ -11,6 +11,8 @@ int main(void) {
 
     // printf("%d", a[1]);  // 작동은 됨, 그러나 부분 지원임을 인지
 
-
+    char *str = "Hello";
+    printf("%c", str[0]);
+    
     return 0;
 }

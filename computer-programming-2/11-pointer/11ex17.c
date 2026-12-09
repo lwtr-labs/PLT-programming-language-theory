@@ -30,5 +30,22 @@ int main(void) {
         }
         printf("\n");
     }
+
+    // 포인터 다르게
+    // printf("\n%10d월\n", month);
+    // printf(" 일 월 화 수 목 금 토\n");
+
+    // int (*p)[7] = cal;
+
+    // for (int w = 0; w < 6; w++) {
+    //     // int *p = cal[w];    // w번째 주의 시작 주소
+    //     for (int k = 0; k < 7; k++) {
+    //         if (p[w][k] == 0)
+    //             printf("   ");
+    //         else 
+    //             printf("%3d", p[w][k]);
+    //     }
+    //     printf("\n");
+    // }
     return 0;
 }

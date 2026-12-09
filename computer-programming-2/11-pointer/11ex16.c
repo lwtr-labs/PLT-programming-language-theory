@@ -4,14 +4,16 @@ int *find_value(int a[], int n, int key, int *idx);   // 포인터를 반환하�
 
 int main(void) {
     int data[SIZE] = { 10, 20, 30, 40, 50 };
-    int idx;
-    int *p = find_value(data, SIZE, 30, &idx);
+    int n, idx;
+    printf("찾을 값을 입력하세요: ");
+    scanf("%d", &n);
 
+    int *p = find_value(data, SIZE, n, &idx);
 
     if (p != NULL) {
-        printf("찾은 값: data[%d] = %d\n", idx, *p);
+        printf("찾은 값: data[%d] = %d\n", (int)(p - data), *p);
         *p = 100;
-        printf("변경 후: data[%d] = %d\n", idx, data[2]);
+        printf("변경 후: data[%d] = %d\n", (int)(p - data), *p);
     }
     else printf("값을 찾지 못했습니다.\n");
     return 0;

@@ -4,7 +4,7 @@ void print_menu(void) {
     printf("=========================\n");
     printf("1. 입금\n");
     printf("2. 출금\n");
-    printf("3. 종료\n");
+    printf("0. 종료\n");
     printf("=========================\n");
 }
 

@@ -21,4 +21,6 @@ int main(void) {
         }
         printf("%d열 평균: %.2f\n", j + 1, (double)sum / ROWS);
     }
+
+    return 0;
 }

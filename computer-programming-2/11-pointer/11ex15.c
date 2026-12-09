@@ -19,6 +19,7 @@ int main(void) {
 
 void make_lotto(int *p, int n) {
     int num, duplicate;
+    int temp, least;
 
     for (int i = 0; i < n; i++) {
         do {
@@ -32,5 +33,20 @@ void make_lotto(int *p, int n) {
             }
         } while (duplicate);                // 중복이면 다시 생성
         *(p + i) = num;                     // 중복이 없으면 배열에 저장
+    }
+
+    // 선택 정렬
+    for (int i = 0; i < n - 1; i++) {
+        least = i;
+        for (int j = i + 1; j < n; j++) {
+            if (*(p + least) > *(p + j))    
+                least = j;
+        }
+
+        if (i != least) {
+            temp = *(p + least);
+            *(p + least) = *(p + i);
+            *(p + i) = temp;
+        }
     }
 }

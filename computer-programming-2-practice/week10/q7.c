@@ -21,7 +21,7 @@ int main(void) {
     maximum = prices[0];
     max_index = 0;
 
-    for (i = 0; i < SIZE; i++) {
+    for (i = 1; i < SIZE; i++) {
         if(prices[i] > maximum) {
             maximum = prices[i];
             max_index = i;
